@@ -1,0 +1,16 @@
+{
+    "name": "retribution-e2e",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Isolated Playwright E2E tests for the retribution website",
+    "scripts": {
+        "test": "playwright test",
+        "test:login": "playwright test tests/login.spec.ts",
+        "test:sso": "playwright test tests/sso.spec.ts",
+        "test:headed": "playwright test --headed"
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.47.0",
+        "dotenv": "^16.4.5"
+    }
+}
